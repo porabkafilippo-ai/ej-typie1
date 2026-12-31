@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "neonkarambits",
+  "version": "${version}",
+  "name": "Neon Karambits",
+  "description": "Cosmetic karambit-style items with a simple selection screen.",
+  "authors": ["Pan"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.pan.neonkarambits.NeonKarambitsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
